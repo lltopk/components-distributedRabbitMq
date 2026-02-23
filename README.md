@@ -1,0 +1,2 @@
+# components-distributedRabbitMq
+components-distributedRabbitMq
